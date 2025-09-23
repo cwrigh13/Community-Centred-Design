@@ -1,7 +1,7 @@
-# Cultural Asset Mapping Guide
+# Cultural Asset Mapping Worksheet
 
 ## Overview
-Cultural Asset Mapping is a powerful tool for understanding the strengths, resources, and capabilities within a community. This guide helps library staff identify and map cultural assets that can inform service design and community engagement strategies.
+Cultural Asset Mapping is a powerful tool for understanding the strengths, resources, and capabilities within a community. This worksheet helps library staff identify and map cultural assets that can inform service design and community engagement strategies.
 
 ## What are Cultural Assets?
 
@@ -47,7 +47,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - Sports and games
 - Healing and wellness practices
 
-## How to Conduct Cultural Asset Mapping
+## How to Use This Worksheet
 
 ### 1. Preparation Phase
 
