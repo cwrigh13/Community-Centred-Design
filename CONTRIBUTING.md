@@ -29,6 +29,7 @@ Thank you for your interest in contributing to the Community-Centred Design fram
 - Use inclusive language that respects diverse communities
 - Keep sentences and paragraphs concise
 - Use headings and bullet points for easy scanning
+- Use Australian English spelling and terminology throughout all content
 
 ### Documentation Standards
 - Include clear instructions for all activities
