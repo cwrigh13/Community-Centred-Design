@@ -7,7 +7,7 @@ Thank you for your interest in contributing to the Community-Centred Design fram
 ### Reporting Issues
 - Use the [Issues](https://github.com/cwrigh13/Community-Centred-Design/issues) tab to report bugs or suggest improvements
 - Be specific about the problem and include steps to reproduce if applicable
-- Use labels to categorize your issue (bug, enhancement, documentation, etc.)
+- Use labels to categorise your issue (bug, enhancement, documentation, etc.)
 
 ### Suggesting Enhancements
 - Open an issue with the "enhancement" label
@@ -107,23 +107,23 @@ Any additional context or considerations
 ### Our Commitment
 We are committed to providing a welcoming and inclusive environment for all contributors, regardless of background, experience, or perspective.
 
-### Expected Behavior
+### Expected Behaviour
 - Use welcoming and inclusive language
 - Be respectful of differing viewpoints
 - Accept constructive criticism gracefully
 - Focus on what's best for the community
 - Show empathy towards others
 
-### Unacceptable Behavior
+### Unacceptable Behaviour
 - Harassment or discrimination
 - Trolling or inflammatory comments
 - Personal attacks or insults
 - Inappropriate or unprofessional conduct
-- Any behavior that makes others feel unwelcome
+- Any behaviour that makes others feel unwelcome
 
 ## Recognition
 
-Contributors will be recognized in:
+Contributors will be recognised in:
 - The project's README file
 - Release notes for significant contributions
 - Community acknowledgments
