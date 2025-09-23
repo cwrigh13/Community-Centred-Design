@@ -86,7 +86,7 @@ This workshop applies the Community-Centred Design framework to the challenge of
    - Identify themes and patterns
    - Use dot-voting to select top 3-5 ideas
 
-**Output**: Prioritized list of innovative solution ideas
+**Output**: Prioritised list of innovative solution ideas
 
 ### Phase 4: The Story (60 minutes)
 **Activity**: Storyboard Development and Paper Prototyping
@@ -133,7 +133,7 @@ This workshop applies the Community-Centred Design framework to the challenge of
 ## Facilitation Tips
 
 ### Before the Workshop
-- **Prepare Materials**: Have all supplies ready and organized
+- **Prepare Materials**: Have all supplies ready and organised
 - **Set the Space**: Arrange tables for group work and movement
 - **Test Technology**: Ensure any digital tools work properly
 - **Brief Community Members**: Explain the process and their role
