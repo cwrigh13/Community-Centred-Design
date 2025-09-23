@@ -91,17 +91,17 @@ For each item, score it on each criterion, then multiply by the weight to get we
 
 ### Top Priorities (Highest Scores)
 
-#### 🥇 First Priority
+#### First Priority
 **Item:** ________________________________  
 **Total Score:** _______  
 **Why this scored highest:**
 
-#### 🥈 Second Priority  
+#### Second Priority  
 **Item:** ________________________________  
 **Total Score:** _______  
 **Why this is important:**
 
-#### 🥉 Third Priority
+#### Third Priority
 **Item:** ________________________________  
 **Total Score:** _______  
 **Key benefits:**

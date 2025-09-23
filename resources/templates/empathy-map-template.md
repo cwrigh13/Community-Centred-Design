@@ -13,7 +13,7 @@ Use this empathy map to better understand your community members' perspectives, 
 
 ## **Person/User Group:** _[Name or description of the person/group you're mapping]_
 
-### 🗣️ **SAYS**
+### **SAYS**
 *What are some quotes and defining words your user said?*
 
 - 
@@ -21,7 +21,7 @@ Use this empathy map to better understand your community members' perspectives, 
 - 
 - 
 
-### 💭 **THINKS**
+### **THINKS**
 *What does your user think? What are their beliefs, thoughts, and assumptions?*
 
 - 
@@ -29,7 +29,7 @@ Use this empathy map to better understand your community members' perspectives, 
 - 
 - 
 
-### 👀 **SEES**
+### **SEES**
 *What does your user see in their environment? What do they encounter in their daily life?*
 
 - 
@@ -37,7 +37,7 @@ Use this empathy map to better understand your community members' perspectives, 
 - 
 - 
 
-### 🎯 **DOES**
+### **DOES**
 *What actions and behaviors does your user take? What do they do differently?*
 
 - 
@@ -47,14 +47,14 @@ Use this empathy map to better understand your community members' perspectives, 
 
 ---
 
-## Pain Points 😟
+## Pain Points
 *What are your user's fears, frustrations, and obstacles?*
 
 - 
 - 
 - 
 
-## Gains/Needs ✨
+## Gains/Needs
 *What does your user want or need to achieve? What would make them happy?*
 
 - 
