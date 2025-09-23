@@ -57,8 +57,8 @@ A wide variety of potential solutions, visually organized and prioritized based 
 
 ## Tools and Templates
 - [Brainstorming Techniques Guide](resources/tools/brainstorming-techniques.md)
-- [Idea Clustering Template](resources/templates/idea-clustering-template.pdf)
-- [Prioritization Matrix](resources/templates/prioritization-matrix.pdf)
+- [Idea Clustering Template](../../resources/templates/idea-clustering-template.md)
+- [Prioritization Matrix](../../resources/templates/prioritization-matrix.md)
 
 ## Success Indicators
 - You have generated 50+ ideas in the session
