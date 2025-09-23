@@ -2,11 +2,11 @@
 
 ## 1. Title and Vision
 
-**Framework Name:** Community-Centred Design
+Community-Centred Design
 
-**Tagline:** A Creative Framework for Building Inclusive Library Services.
+A Creative Framework for Building Inclusive Library Services.
 
-**Vision Statement:** This framework is designed to empower Australian public library staff to move beyond traditional community consultation and engage in true co-design. It provides a structured yet flexible process for creating services, programs, and technology solutions with diverse community members, not just for them. The goal is to ensure every new library initiative is relevant, respectful, and genuinely meets the needs of our multicultural communities.
+This framework is designed to empower Australian public library staff to move beyond traditional community consultation and engage in true co-design. It provides a structured yet flexible process for creating services, programs, and technology solutions with diverse community members, not just for them. The goal is to ensure every new library initiative is relevant, respectful, and genuinely meets the needs of our multicultural communities.
 
 ## 2. The Core Principles
 
