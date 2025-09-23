@@ -1,7 +1,7 @@
-# Prioritization Matrix Template
+# Prioritisation Matrix Template
 
 ## Overview
-Use this template to systematically evaluate and prioritize ideas, features, or solutions based on multiple criteria. This helps teams make objective decisions about what to focus on first.
+Use this template to systematically evaluate and prioritise ideas, features, or solutions based on multiple criteria. This helps teams make objective decisions about what to focus on first.
 
 ## Instructions
 1. List all ideas/options you want to evaluate
@@ -12,9 +12,9 @@ Use this template to systematically evaluate and prioritize ideas, features, or 
 
 ---
 
-## Prioritization Setup
+## Prioritisation Setup
 
-### What are you prioritizing?
+### What are you prioritising?
 **Project/Context:** ________________________________
 
 **Decision deadline:** _______________  
@@ -70,7 +70,7 @@ For each item, score it on each criterion, then multiply by the weight to get we
 
 ---
 
-## Prioritization Matrix
+## Prioritisation Matrix
 
 | Item | Criterion 1 | Weighted | Criterion 2 | Weighted | Criterion 3 | Weighted | Criterion 4 | Weighted | Criterion 5 | Weighted | **Total** | **Rank** |
 |------|-------------|----------|-------------|----------|-------------|----------|-------------|----------|-------------|----------|-----------|----------|
@@ -108,7 +108,7 @@ For each item, score it on each criterion, then multiply by the weight to get we
 
 ---
 
-## Alternative Prioritization Views
+## Alternative Prioritisation Views
 
 ### High Impact, Low Effort (Quick Wins)
 *Items that scored high on impact but low on effort/cost*
@@ -138,7 +138,7 @@ For each item, score it on each criterion, then multiply by the weight to get we
 
 ## Decision & Next Steps
 
-### Final Prioritization Decision
+### Final Prioritisation Decision
 Based on the matrix and discussion, our priority order is:
 
 1. **[Item]** - Start immediately
@@ -148,7 +148,7 @@ Based on the matrix and discussion, our priority order is:
 5. **[Item]** - Not pursuing at this time
 
 ### Rationale for Final Decision
-*Why did you choose this prioritization? Did you override the matrix scores for any reason?*
+*Why did you choose this prioritisation? Did you override the matrix scores for any reason?*
 
 ### Resource Allocation
 | Priority | Resources Assigned | Timeline | Owner |
@@ -182,8 +182,8 @@ Based on the matrix and discussion, our priority order is:
 - **Formal review:** [Date] - _Do priorities need to shift?_
 - **Annual review:** [Date] - _Major priority reassessment_
 
-### Criteria for Re-prioritization
-*What would cause you to redo this prioritization exercise?*
+### Criteria for Re-prioritisation
+*What would cause you to redo this prioritisation exercise?*
 - [ ] New information about community needs
 - [ ] Significant resource changes
 - [ ] External factors/opportunities
@@ -195,7 +195,7 @@ Based on the matrix and discussion, our priority order is:
 ## Reflection & Learning
 
 ### Process Evaluation
-**What worked well in this prioritization process?**
+**What worked well in this prioritisation process?**
 
 **What would you do differently next time?**
 
