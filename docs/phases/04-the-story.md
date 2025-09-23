@@ -44,9 +44,9 @@ The Story phase transforms your top idea into a tangible, language-agnostic prot
 A simple, tangible, and language-agnostic prototype that can be shared with the community to gather clear and meaningful feedback.
 
 ## Tools and Templates
-- [Storyboard Template](../../resources/templates/storyboard-template.md)
-- [Paper Prototype Guide](resources/tools/paper-prototyping-guide.md)
-- [Role-Play Scenarios](resources/tools/role-play-scenarios.md)
+- [Storyboard Template](/resources/templates/storyboard-template.md)
+- [Paper Prototype Guide](/resources/tools/paper-prototyping-guide.md)
+- [Role-Play Scenarios](/resources/tools/role-play-scenarios.md)
 
 ## Success Indicators
 - You have a clear six-panel storyboard

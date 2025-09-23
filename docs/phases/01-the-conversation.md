@@ -33,9 +33,9 @@ A rich, qualitative understanding of the community's needs, aspirations, and bar
 - **Key Insights**: Documented observations and patterns that emerge from the research
 
 ## Tools and Templates
-- [Empathy Map Template](../../resources/templates/empathy-map-template.md)
-- [Community Walk Guide](../../resources/tools/community-walk-guide.md)
-- [Cultural Asset Mapping Worksheet](../../resources/tools/cultural-asset-mapping.md)
+- [Empathy Map Template](/resources/templates/empathy-map-template.md)
+- [Community Walk Guide](/resources/tools/community-walk-guide.md)
+- [Cultural Asset Mapping Worksheet](/resources/tools/cultural-asset-mapping.md)
 
 ## Success Indicators
 - You have 3-5 detailed personas representing different community segments

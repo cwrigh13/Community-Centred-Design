@@ -40,11 +40,11 @@ Generic design frameworks are not built for the unique context of public service
 
 1. **Understand the Principles**: Review the three core principles above
 2. **Choose Your Phase**: Start with [Phase 1: The Conversation](phases/01-the-conversation.md) if you're beginning a new project
-3. **Use the Tools**: Check out our [Resources](resources/) for templates and guides
+3. **Use the Tools**: Check out our [Resources](/resources/) for templates and guides
 4. **Learn by Example**: See our [Workshop Guides](workshop-guides/) for practical applications
 
 ## Next Steps
 
 - Explore the [Five Phases](phases/) in detail
-- Download our [Workshop Templates](resources/templates/)
-- Read [Case Studies](resources/case-studies/) of successful implementations
+- Download our [Workshop Templates](/resources/templates/)
+- Read [Case Studies](/resources/case-studies/) of successful implementations

@@ -44,9 +44,9 @@ The Focus phase is about synthesizing all the rich insights gathered in The Conv
 A clear, concise, and human-centred problem statement that provides a unified focus for the entire project team.
 
 ## Tools and Templates
-- [POV Statement Template](../../resources/templates/pov-template.md)
-- [HMW Question Generator](resources/tools/hmw-generator.md)
-- [Dot-Voting Guide](resources/tools/dot-voting-guide.md)
+- [POV Statement Template](/resources/templates/pov-template.md)
+- [HMW Question Generator](/resources/tools/hmw-generator.md)
+- [Dot-Voting Guide](/resources/tools/dot-voting-guide.md)
 
 ## Success Indicators
 - You have a single, clear POV statement

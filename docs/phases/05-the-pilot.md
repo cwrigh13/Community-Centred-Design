@@ -43,9 +43,9 @@ The Pilot phase is about testing your validated solution in a real-world setting
 A validated service concept and a clear, documented plan for a low-cost, low-risk pilot program.
 
 ## Tools and Templates
-- [Pilot Plan Template](../../resources/templates/pilot-plan-template.md)
-- [Success Metrics Worksheet](../../resources/templates/success-metrics-worksheet.md)
-- [Implementation Roadmap](../../resources/templates/implementation-roadmap.md)
+- [Pilot Plan Template](/resources/templates/pilot-plan-template.md)
+- [Success Metrics Worksheet](/resources/templates/success-metrics-worksheet.md)
+- [Implementation Roadmap](/resources/templates/implementation-roadmap.md)
 
 ## Success Indicators
 - Community members are excited about the pilot

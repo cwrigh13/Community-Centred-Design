@@ -52,7 +52,7 @@ This framework ensures every new library initiative is relevant, respectful, and
 
 1. **New to the framework?** Start with the [Framework Overview](docs/framework-overview.md)
 2. **Ready to run a workshop?** Check out our [Workshop Guides](docs/workshop-guides/)
-3. **Need templates?** Browse our [Resources](resources/) section
+3. **Need templates?** Browse our [Resources](/resources/) section
 
 ## Workshop Example
 

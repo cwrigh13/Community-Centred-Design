@@ -180,7 +180,7 @@ This workshop applies the Community-Centred Design framework to the challenge of
 5. **Scaling**: Plan for expansion to other branches or communities
 
 ## Resources
-- [Workshop Templates](resources/templates/)
-- [Facilitation Guide](resources/tools/facilitation-guide.md)
-- [Community Engagement Tips](resources/tools/community-engagement-tips.md)
-- [Pilot Planning Checklist](resources/templates/pilot-planning-checklist.md)
+- [Workshop Templates](/resources/templates/)
+- [Facilitation Guide](/resources/tools/facilitation-guide.md)
+- [Community Engagement Tips](/resources/tools/community-engagement-tips.md)
+- [Pilot Planning Checklist](/resources/templates/pilot-planning-checklist.md)

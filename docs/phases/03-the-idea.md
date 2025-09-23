@@ -56,9 +56,9 @@ The Idea phase is about generating a wide variety of creative solutions to addre
 A wide variety of potential solutions, visually organized and prioritized based on their potential impact and feasibility.
 
 ## Tools and Templates
-- [Brainstorming Techniques Guide](resources/tools/brainstorming-techniques.md)
-- [Idea Clustering Template](../../resources/templates/idea-clustering-template.md)
-- [Prioritization Matrix](../../resources/templates/prioritization-matrix.md)
+- [Brainstorming Techniques Guide](/resources/tools/brainstorming-techniques.md)
+- [Idea Clustering Template](/resources/templates/idea-clustering-template.md)
+- [Prioritization Matrix](/resources/templates/prioritization-matrix.md)
 
 ## Success Indicators
 - You have generated 50+ ideas in the session
