@@ -8,7 +8,17 @@ A Creative Framework for Building Inclusive Library Services.
 
 This framework is designed to empower Australian public library staff to move beyond traditional community consultation and engage in true co-design. It provides a structured yet flexible process for creating services, programs, and technology solutions with diverse community members, not just for them. The goal is to ensure every new library initiative is relevant, respectful, and genuinely meets the needs of our multicultural communities.
 
-## 2. The Core Principles
+## 2. Framework Development and Origins
+
+Community-Centred Design emerged from years of practical experience working directly with CALD communities across Sydney, Australia. While it draws inspiration from established methodologies like [Design Thinking](https://en.wikipedia.org/wiki/Design_thinking) and [Art Thinking](https://www.artthinking.com.au/), this framework was specifically developed through hands-on collaboration with diverse communities, recognizing that generic design approaches often fall short in multicultural public service contexts.
+
+The framework's development was grounded in the understanding that CALD communities in Australia face unique challenges when accessing library services—from language barriers and unfamiliar service models to cultural differences in information-seeking behaviors. Rather than adapting existing frameworks, this approach was built from the ground up through direct community engagement, iterative testing, and continuous refinement based on real-world outcomes.
+
+What sets Community-Centred Design apart is its foundation in lived experience rather than theoretical models. Every principle, phase, and activity has been tested and refined through actual projects with CALD communities, ensuring that the framework not only sounds good on paper but delivers meaningful results in practice. This Australian context is crucial—the framework incorporates specific cultural considerations, service delivery realities, and community dynamics that are unique to the Australian multicultural landscape.
+
+The emphasis on low-fidelity storytelling, for example, emerged directly from working with communities where English is not the first language, while the focus on cultural asset mapping grew from recognizing the rich knowledge and networks that CALD communities bring to library partnerships. This is not design thinking adapted for libraries—this is a purpose-built framework for Australian public libraries serving diverse communities.
+
+## 3. The Core Principles
 
 Community-Centred Design is guided by three foundational principles that merge compassionate inquiry into community needs with the creative reframing of challenges, grounded in the public service ethos of a library.
 
@@ -18,7 +28,7 @@ Community-Centred Design is guided by three foundational principles that merge c
 
 **Low-Fidelity Storytelling (Prototype + Tangibility):** This principle focuses on making ideas tangible in a way that transcends language barriers. Instead of complex technical documents, we create simple, human-centred prototypes—like visual storyboards, role-playing scenarios, or paper mock-ups—to effectively communicate a proposed service to a multilingual audience, inviting feedback and co-creation.
 
-## 3. The Five Phases of the Framework
+## 4. The Five Phases of the Framework
 
 The framework unfolds over five distinct phases, moving from broad understanding to a concrete, actionable pilot.
 
@@ -79,7 +89,7 @@ The framework unfolds over five distinct phases, moving from broad understanding
 
 **Desired Outcome:** A validated service concept and a clear, documented plan for a low-cost, low-risk pilot program.
 
-## 4. Sample Workshop Blueprint: "Improving Digital Literacy for New Migrants"
+## 5. Sample Workshop Blueprint: "Improving Digital Literacy for New Migrants"
 
 | Time Allotment | Phase | Key Activity |
 |---|---|---|
@@ -89,7 +99,7 @@ The framework unfolds over five distinct phases, moving from broad understanding
 | 60 mins | 4. The Story | The team develops a six-panel storyboard for the top-voted idea, visually narrating how a new migrant would experience the proposed solution. |
 | 45 mins | 5. The Pilot (Plan) | The team presents their storyboard and collaborates to create a one-page pilot plan, outlining the key assumptions to test, success metrics, and immediate next steps. |
 
-## 5. Application & Value Proposition
+## 6. Application & Value Proposition
 
 Generic design frameworks are not built for the unique context of public service and community trust. Community-Centred Design is superior for the public library sector because it is purpose-built to navigate this environment.
 
