@@ -183,4 +183,4 @@ This workshop applies the Community-Centred Design framework to the challenge of
 - [Workshop Templates](resources/templates/)
 - [Facilitation Guide](resources/tools/facilitation-guide.md)
 - [Community Engagement Tips](resources/tools/community-engagement-tips.md)
-- [Pilot Planning Checklist](resources/templates/pilot-planning-checklist.pdf)
+- [Pilot Planning Checklist](resources/templates/pilot-planning-checklist.md)
