@@ -67,7 +67,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 - Building on others' concepts
 
 **Tips:**
-- Use different colored sticky notes for each round
+- Use different coloured sticky notes for each round
 - Encourage building on previous ideas
 - Keep writing time short to maintain energy
 - Collect all ideas at the end
@@ -89,29 +89,29 @@ Effective brainstorming is essential for generating creative, culturally relevan
 - Quick ideation sessions
 
 **Tips:**
-- Emphasize speed over quality
+- Emphasise speed over quality
 - Encourage simple sketches and symbols
 - Don't worry about artistic ability
 - Focus on the concept, not the drawing
 
 ### 4. Mind Mapping
-**Purpose**: Organize ideas visually and show relationships
+**Purpose**: Organise ideas visually and show relationships
 
 **How to Use:**
 - Start with a central topic or problem
 - Draw branches for different categories
 - Add sub-branches for specific ideas
-- Use colors, symbols, and images
+- Use colours, symbols, and images
 - Connect related ideas with lines
 
 **Best For:**
 - Visual learners
-- Organizing complex topics
+- Organising complex topics
 - Showing relationships between ideas
 - Individual or small group work
 
 **Tips:**
-- Use different colors for different categories
+- Use different colours for different categories
 - Encourage visual symbols and images
 - Don't worry about neatness
 - Focus on connections and relationships
@@ -171,7 +171,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 - **Black Hat**: Cautions and potential problems
 - **Yellow Hat**: Benefits and positive aspects
 - **Green Hat**: Creativity and new ideas
-- **Blue Hat**: Process and organization
+- **Blue Hat**: Process and organisation
 
 **Best For:**
 - Comprehensive idea evaluation
@@ -180,7 +180,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 - Decision-making processes
 
 **Tips:**
-- Use different colored hats or cards
+- Use different coloured hats or cards
 - Focus on one perspective at a time
 - Encourage everyone to contribute to each hat
 - Look for insights that emerge from the process
@@ -192,7 +192,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 - Post ideas around the room on large sheets of paper
 - Participants walk around and read all ideas
 - Add comments, questions, or new ideas to each sheet
-- Use different colored markers for different types of comments
+- Use different coloured markers for different types of comments
 - Discuss findings as a group
 
 **Best For:**
@@ -210,7 +210,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 ## Facilitation Tips
 
 ### 1. Before the Session
-- **Prepare Materials**: Have all supplies ready and organized
+- **Prepare Materials**: Have all supplies ready and organised
 - **Set the Space**: Arrange tables and chairs for collaboration
 - **Choose Techniques**: Select methods appropriate for your group
 - **Plan Timing**: Allocate time for each activity
@@ -226,7 +226,7 @@ Effective brainstorming is essential for generating creative, culturally relevan
 ### 3. After the Session
 - **Review Ideas**: Go through all generated ideas
 - **Group Similar Ideas**: Look for patterns and themes
-- **Prioritize**: Use voting or discussion to identify top ideas
+- **Prioritise**: Use voting or discussion to identify top ideas
 - **Plan Next Steps**: Decide how to develop selected ideas
 - **Follow Up**: Share results and next steps with participants
 
@@ -278,8 +278,8 @@ A successful brainstorming session will have:
 ## Next Steps
 
 After brainstorming:
-1. **Review and Organize**: Categorize and group similar ideas
-2. **Evaluate and Prioritize**: Use criteria to select top ideas
+1. **Review and Organise**: Categorise and group similar ideas
+2. **Evaluate and Prioritise**: Use criteria to select top ideas
 3. **Develop Further**: Take selected ideas to the next level
 4. **Test and Refine**: Create prototypes and get feedback
 5. **Implement**: Put the best ideas into action

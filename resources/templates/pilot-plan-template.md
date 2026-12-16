@@ -1,7 +1,7 @@
 # Pilot Plan Template
 
 ## Overview
-Use this template to plan and execute a pilot implementation of your community-centered design solution. A well-planned pilot helps you test your solution in a controlled environment before full implementation.
+Use this template to plan and execute a pilot implementation of your community-centred design solution. A well-planned pilot helps you test your solution in a controlled environment before full implementation.
 
 ## Instructions
 1. Define clear pilot objectives and success criteria
@@ -93,7 +93,7 @@ _Brief description of what you're testing_
 | | Mid-pilot check-in | ☐ |
 | | Data collection complete | ☐ |
 | | Analysis complete | ☐ |
-| | Report finalized | ☐ |
+| | Report finalised | ☐ |
 
 ### Weekly Schedule
 **Week 1:** 

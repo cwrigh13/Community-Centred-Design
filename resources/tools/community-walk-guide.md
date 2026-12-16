@@ -5,7 +5,7 @@ Community walks are a powerful way to understand the lived experiences of commun
 
 ## What is a Community Walk?
 
-A community walk is a guided tour of a neighborhood or community area, led by community members who share their daily experiences, challenges, and opportunities. It's an opportunity to:
+A community walk is a guided tour of a neighbourhood or community area, led by community members who share their daily experiences, challenges, and opportunities. It's an opportunity to:
 
 - See the community through the eyes of residents
 - Understand daily routines and journeys
@@ -26,10 +26,10 @@ A community walk is a guided tour of a neighborhood or community area, led by co
 ### 2. Choose the Route
 - **Daily Journey Routes**: Paths people take for work, school, shopping
 - **Cultural Sites**: Important religious, cultural, or historical locations
-- **Community Spaces**: Parks, community centers, gathering places
+- **Community Spaces**: Parks, community centres, gathering places
 - **Commercial Areas**: Markets, shops, restaurants, cafes
 - **Transportation Hubs**: Bus stops, train stations, parking areas
-- **Residential Areas**: Neighborhoods where people live
+- **Residential Areas**: Neighbourhoods where people live
 
 ### 3. Prepare for the Walk
 - **Research the Area**: Learn about the community's history and culture
@@ -57,13 +57,13 @@ A community walk is a guided tour of a neighborhood or community area, led by co
 - **Be Respectful**: Respect people's privacy and cultural practices
 
 ### 3. Key Areas to Explore
-- **Homes and Neighborhoods**: Where people live and gather
+- **Homes and Neighbourhoods**: Where people live and gather
 - **Workplaces**: Where people work and earn income
-- **Educational Spaces**: Schools, libraries, learning centers
-- **Health Services**: Clinics, hospitals, wellness centers
-- **Religious Spaces**: Churches, mosques, temples, spiritual centers
+- **Educational Spaces**: Schools, libraries, learning centres
+- **Health Services**: Clinics, hospitals, wellness centres
+- **Religious Spaces**: Churches, mosques, temples, spiritual centres
 - **Commercial Areas**: Markets, shops, restaurants, cafes
-- **Public Spaces**: Parks, plazas, community centers
+- **Public Spaces**: Parks, plazas, community centres
 - **Transportation**: Bus stops, train stations, walking paths
 
 ## Observation Techniques
@@ -155,7 +155,7 @@ A community walk is a guided tour of a neighborhood or community area, led by co
 - **Review Notes**: Go through all observations and conversations
 - **Identify Patterns**: Look for common themes and insights
 - **Map Findings**: Create visual maps of key discoveries
-- **Synthesize Insights**: Combine observations into key learnings
+- **Synthesise Insights**: Combine observations into key learnings
 - **Document Recommendations**: Note potential actions and improvements
 
 ### 3. Sharing Results
@@ -196,7 +196,7 @@ A community walk is a guided tour of a neighborhood or community area, led by co
 - Plan efficient routes that cover key areas
 - Focus on the most important locations and activities
 - Use multiple shorter walks instead of one long walk
-- Prioritize areas most relevant to library services
+- Prioritise areas most relevant to library services
 - Be flexible and adjust plans as needed
 
 ## Success Indicators
@@ -213,7 +213,7 @@ A successful community walk will result in:
 ## Next Steps
 
 After completing community walks:
-1. **Analyze Findings**: Review all observations and insights
+1. **Analyse Findings**: Review all observations and insights
 2. **Share Results**: Present findings to staff and community
 3. **Develop Relationships**: Build on connections made during walks
 4. **Create Partnerships**: Work with identified community assets
@@ -228,7 +228,7 @@ After completing community walks:
 - Cultural competency training materials
 - Community engagement guides
 - Intercultural communication resources
-- Local community organization contacts
+- Local community organisation contacts
 
 ### Documentation Tools
 - Notebooks and pens
@@ -244,4 +244,4 @@ After completing community walks:
 - Evaluation and assessment tools
 - Communication and reporting templates
 
-Remember: Community walks are not just about gathering information—they're about building relationships and understanding. Approach them with curiosity, respect, and a genuine desire to learn from and serve the community.
+Remember: Community walks are not just about gathering information. They're about building relationships and understanding. Approach them with curiosity, respect, and a genuine desire to learn from and serve the community.

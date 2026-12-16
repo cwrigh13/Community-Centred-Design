@@ -10,7 +10,7 @@ This guide provides practical tips and techniques for facilitating Community-Cen
 - **Wall Space**: Ensure plenty of wall space for posting ideas and activities
 - **Lighting**: Good natural light or bright artificial lighting
 - **Accessibility**: Check for wheelchair access, hearing loops, and clear pathways
-- **Materials**: Have all supplies ready and organized before participants arrive
+- **Materials**: Have all supplies ready and organised before participants arrive
 
 ### 2. Participant Preparation
 - **Send Pre-Work**: Brief participants on what to expect and any preparation needed
@@ -39,18 +39,18 @@ This guide provides practical tips and techniques for facilitating Community-Cen
 - **Quiet Participants**: Check in with quieter members regularly
 - **Dominant Voices**: Gently redirect conversations to include others
 - **Cultural Sensitivity**: Be aware of different communication styles
-- **Energy Management**: Use energizers and breaks to maintain engagement
+- **Energy Management**: Use energisers and breaks to maintain engagement
 
 ### 3. Visual Facilitation
 - **Use Large Text**: Write big and clear for everyone to see
-- **Color Coding**: Use different colors for different types of ideas
+- **Colour Coding**: Use different colours for different types of ideas
 - **Sticky Notes**: Encourage visual thinking and easy rearrangement
 - **Drawings**: Use simple sketches to illustrate concepts
-- **Charts and Graphs**: Visualize data and patterns
+- **Charts and Graphs**: Visualise data and patterns
 
 ## Workshop Activities
 
-### 1. Icebreakers and Energizers
+### 1. Icebreakers and Energisers
 - **Name Games**: Help participants learn each other's names
 - **Cultural Sharing**: Invite participants to share something from their culture
 - **Movement Activities**: Get people moving to increase energy
@@ -61,13 +61,13 @@ This guide provides practical tips and techniques for facilitating Community-Cen
 - **Round Robin**: Each person shares one idea in turn
 - **Brainwriting**: Silent idea generation on sticky notes
 - **Crazy Eights**: Rapid sketching of 8 ideas in 8 minutes
-- **Mind Mapping**: Visual organization of related ideas
+- **Mind Mapping**: Visual organisation of related ideas
 - **Role Playing**: Act out different scenarios or perspectives
 
 ### 3. Decision Making
 - **Dot Voting**: Participants vote on their preferred options
 - **Consensus Building**: Work together to find solutions everyone can support
-- **Priority Matrix**: Organize ideas by impact and feasibility
+- **Priority Matrix**: Organise ideas by impact and feasibility
 - **Pros and Cons**: List advantages and disadvantages of each option
 - **Straw Polling**: Quick informal votes to gauge group sentiment
 
@@ -107,11 +107,11 @@ This guide provides practical tips and techniques for facilitating Community-Cen
 
 ### Challenge: Low Energy
 **Solutions:**
-- Use energizing activities and movement
+- Use energising activities and movement
 - Take regular breaks
 - Provide healthy snacks and drinks
 - Change activities frequently
-- Use music or other energizing elements
+- Use music or other energising elements
 
 ## Cultural Considerations
 
@@ -160,7 +160,7 @@ This guide provides practical tips and techniques for facilitating Community-Cen
 
 ### Essential Supplies
 - Large sheets of paper or whiteboards
-- Sticky notes in multiple colors
+- Sticky notes in multiple colours
 - Markers and pens
 - Timer
 - Camera for documentation

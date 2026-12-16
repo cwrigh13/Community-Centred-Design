@@ -1,7 +1,7 @@
 # Idea Clustering Template
 
 ## Overview
-Use this template to organize and group related ideas during brainstorming sessions. Clustering helps identify patterns, themes, and potential solution areas for your community-centered design challenge.
+Use this template to organise and group related ideas during brainstorming sessions. Clustering helps identify patterns, themes, and potential solution areas for your community-centred design challenge.
 
 ## Instructions
 1. Start with all ideas from your brainstorming session

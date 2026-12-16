@@ -16,13 +16,13 @@ The Conversation phase is about moving beyond traditional community consultation
 
 ### 2. Cultural Asset Mapping Sessions
 - Facilitate sessions with community leaders to identify existing strengths and resources
-- Map cultural organizations, informal networks, and community champions
+- Map cultural organisations, informal networks, and community champions
 - Identify cultural practices and traditions that could inform service design
 - Document both formal and informal community assets
 
 ### 3. Guided Community Walks
 - Undertake walks with residents to understand their daily journeys
-- Observe information-seeking behaviors in natural settings
+- Observe information-seeking behaviours in natural settings
 - Identify physical and social barriers to library access
 - Document environmental factors that influence community needs
 
@@ -50,4 +50,4 @@ A rich, qualitative understanding of the community's needs, aspirations, and bar
 - **Documentation**: Use photos, videos, and visual notes to capture rich insights
 
 ## Next Steps
-Once you have a comprehensive understanding of your community, move to [Phase 2: The Focus](02-the-focus.md) to synthesize your insights into actionable problem statements.
+Once you have a comprehensive understanding of your community, move to [Phase 2: The Focus](02-the-focus.md) to synthesise your insights into actionable problem statements.

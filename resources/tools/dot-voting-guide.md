@@ -1,13 +1,13 @@
 # Dot Voting Guide
 
 ## Overview
-Dot voting is a simple, democratic way to prioritize ideas and make decisions in group settings. This guide provides practical strategies for using dot voting effectively in Community-Centred Design workshops and meetings.
+Dot voting is a simple, democratic way to prioritise ideas and make decisions in group settings. This guide provides practical strategies for using dot voting effectively in Community-Centred Design workshops and meetings.
 
 ## What is Dot Voting?
 
 Dot voting is a participatory decision-making technique where:
 - **Participants Vote**: Each person gets a set number of votes (usually 3-5)
-- **Visual Representation**: Votes are represented by colored dots or stickers
+- **Visual Representation**: Votes are represented by coloured dots or stickers
 - **Quick Results**: Provides immediate visual feedback on group preferences
 - **Equal Participation**: Everyone has the same voting power
 - **Transparent Process**: Results are visible and open to all
@@ -30,7 +30,7 @@ Dot voting is a participatory decision-making technique where:
 
 ### 3. Engaging and Fun
 - **Interactive**: Participants actively engage in the process
-- **Visual**: Colorful dots make the process engaging
+- **Visual**: Colourful dots make the process engaging
 - **Satisfying**: People enjoy seeing their votes counted
 - **Inclusive**: Works for people with different communication styles
 - **Memorable**: Results are easy to remember and reference
@@ -40,16 +40,16 @@ Dot voting is a participatory decision-making technique where:
 ### 1. Preparation
 
 #### Materials Needed
-- **Colored Dots**: Sticky dots in different colors (3-5 colors)
+- **Coloured Dots**: Sticky dots in different colours (3-5 colours)
 - **Voting Surface**: Large sheets of paper or whiteboards
 - **Ideas Display**: Clear display of all options to vote on
-- **Markers**: For labeling and organizing
+- **Markers**: For labeling and organising
 - **Timer**: To keep the process moving
 
 #### Set Up the Space
 - **Display Options**: Post all ideas or options clearly
 - **Provide Space**: Ensure enough room for everyone to vote
-- **Organize Materials**: Have dots and markers ready
+- **Organise Materials**: Have dots and markers ready
 - **Clear Instructions**: Post voting rules and process
 - **Time Limits**: Set clear time limits for voting
 
@@ -63,12 +63,12 @@ Dot voting is a participatory decision-making technique where:
 - **Ask Questions**: Clarify any confusion before voting begins
 
 #### Example Instructions
-"Each of you will receive 3 colored dots. You can use these dots to vote for your favorite ideas. You can put all 3 dots on one idea, or spread them across different ideas. You have 5 minutes to vote. Please vote silently and independently."
+"Each of you will receive 3 coloured dots. You can use these dots to vote for your favourite ideas. You can put all 3 dots on one idea, or spread them across different ideas. You have 5 minutes to vote. Please vote silently and independently."
 
 ### 3. Conduct the Voting
 
 #### Distribute Materials
-- **Give Each Person**: Same number of dots in same color
+- **Give Each Person**: Same number of dots in same colour
 - **Provide Instructions**: Remind people of the voting rules
 - **Set Timer**: Start the countdown
 - **Monitor Process**: Watch for questions or confusion
@@ -81,7 +81,7 @@ Dot voting is a participatory decision-making technique where:
 - **Ensure Participation**: Make sure everyone is voting
 - **Document Process**: Take photos of the voting process
 
-### 4. Count and Analyze Results
+### 4. Count and Analyse Results
 
 #### Count Votes
 - **Count Dots**: Count the number of dots on each option
@@ -90,7 +90,7 @@ Dot voting is a participatory decision-making technique where:
 - **Look for Patterns**: Notice any interesting voting patterns
 - **Document Results**: Take photos of the final results
 
-#### Analyze Results
+#### Analyse Results
 - **Clear Winners**: Options with significantly more votes
 - **Close Races**: Options with similar vote counts
 - **Consensus**: High agreement on certain options
@@ -100,8 +100,8 @@ Dot voting is a participatory decision-making technique where:
 ## Variations of Dot Voting
 
 ### 1. Weighted Voting
-- **Different Colors**: Use different colored dots for different priorities
-- **Point Values**: Assign different point values to different colors
+- **Different Colours**: Use different coloured dots for different priorities
+- **Point Values**: Assign different point values to different colours
 - **Priority Levels**: Red dots = high priority, blue dots = medium priority
 - **Complex Analysis**: More sophisticated result interpretation
 - **Strategic Voting**: Participants can be more strategic in their voting
@@ -114,7 +114,7 @@ Dot voting is a participatory decision-making technique where:
 - **Refined Results**: More focused decision-making
 
 ### 3. Category Voting
-- **Group Options**: Organize options into categories
+- **Group Options**: Organise options into categories
 - **Vote by Category**: Vote within each category
 - **Category Winners**: Identify winners in each category
 - **Overall Analysis**: Look at results across categories
@@ -132,13 +132,13 @@ Dot voting is a participatory decision-making technique where:
 ### 1. Clear Communication
 - **Simple Instructions**: Use clear, simple language
 - **Visual Examples**: Show examples of how to vote
-- **Repeat Key Points**: Emphasize important rules
+- **Repeat Key Points**: Emphasise important rules
 - **Answer Questions**: Be available to clarify confusion
 - **Check Understanding**: Ensure everyone understands before voting
 
 ### 2. Fair Process
 - **Equal Votes**: Everyone gets the same number of votes
-- **Same Materials**: Use the same colored dots for everyone
+- **Same Materials**: Use the same coloured dots for everyone
 - **Clear Options**: Make sure all options are clearly displayed
 - **Adequate Time**: Give enough time for thoughtful voting
 - **No Pressure**: Don't influence people's voting choices
@@ -211,7 +211,7 @@ Dot voting is a participatory decision-making technique where:
 ### 3. Diverse Results
 - **Spread Votes**: Votes are spread across many options
 - **No Clear Winner**: No single option dominates
-- **Need Prioritization**: May need to prioritize differently
+- **Need Prioritisation**: May need to prioritise differently
 - **Consider Categories**: Look at results by category
 - **Refine Options**: May need to refine or combine options
 
@@ -252,7 +252,7 @@ A successful dot voting session will have:
 ## Next Steps
 
 After dot voting:
-1. **Analyze Results**: Review and interpret the voting outcomes
+1. **Analyse Results**: Review and interpret the voting outcomes
 2. **Plan Implementation**: Develop action plans for selected options
 3. **Communicate Outcomes**: Share results with relevant stakeholders
 4. **Take Action**: Begin implementing the selected options

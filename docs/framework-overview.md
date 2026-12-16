@@ -22,7 +22,7 @@ This principle encourages breaking free from traditional library service models.
 
 ### Low-Fidelity Storytelling (Prototype + Tangibility)
 
-This principle focuses on making ideas tangible in a way that transcends language barriers. Instead of complex technical documents, we create simple, human-centred prototypes—like visual storyboards, role-playing scenarios, or paper mock-ups—to effectively communicate a proposed service to a multilingual audience, inviting feedback and co-creation.
+This principle focuses on making ideas tangible in a way that transcends language barriers. Instead of complex technical documents, we create simple, human-centred prototypes, like visual storyboards, role-playing scenarios, or paper mock-ups, to effectively communicate a proposed service to a multilingual audience, inviting feedback and co-creation.
 
 ## Application & Value Proposition
 

@@ -9,7 +9,7 @@ Role-playing involves acting out service interactions to:
 - Test how services work in real-world situations
 - Identify potential problems and friction points
 - Practice different scenarios and user paths
-- Validate assumptions about user behavior
+- Validate assumptions about user behaviour
 - Build empathy and understanding
 
 ## Benefits of Role-Playing
@@ -98,7 +98,7 @@ Role-playing involves acting out service interactions to:
 - Library staff member coordinating events
 - Other community members (optional)
 
-**Situation**: A community leader wants to organize a cultural celebration at the library.
+**Situation**: A community leader wants to organise a cultural celebration at the library.
 
 **Key Elements to Test**:
 - Understanding of cultural requirements
@@ -159,12 +159,12 @@ Role-playing involves acting out service interactions to:
 
 ### 1. Before the Role-Play
 - **Set Clear Objectives**: Explain what you're testing
-- **Create Safe Environment**: Emphasize learning, not performance
+- **Create Safe Environment**: Emphasise learning, not performance
 - **Provide Context**: Give background information about the situation
 - **Assign Roles Clearly**: Make sure everyone understands their role
 
 ### 2. During the Role-Play
-- **Stay in Character**: Encourage realistic behavior
+- **Stay in Character**: Encourage realistic behaviour
 - **Allow Natural Flow**: Don't over-direct the interaction
 - **Document Observations**: Note key moments and insights
 - **Manage Time**: Keep sessions focused and on track
@@ -201,7 +201,7 @@ Role-playing involves acting out service interactions to:
 ### Challenge: Participants Feel Self-Conscious
 **Solutions:**
 - Start with simple, low-stakes scenarios
-- Emphasize that it's about testing the service, not the person
+- Emphasise that it's about testing the service, not the person
 - Use humor and encouragement
 - Provide clear roles and scripts if needed
 
@@ -252,7 +252,7 @@ Successful role-play sessions will result in:
 ## Next Steps
 
 After role-play sessions:
-1. **Analyze Results**: Review all observations and insights
+1. **Analyse Results**: Review all observations and insights
 2. **Identify Patterns**: Look for common themes across scenarios
 3. **Make Improvements**: Implement changes based on learnings
 4. **Test Again**: Role-play revised scenarios to validate improvements

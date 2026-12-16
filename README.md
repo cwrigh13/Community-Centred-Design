@@ -2,6 +2,8 @@
 
 > A Creative Framework for Building Inclusive Library Services
 
+This is a personal project, not an official Georges River Council or Georges River Libraries resource.
+
 ## Overview
 
 Community-Centred Design is a structured yet flexible framework designed to empower Australian public library staff to move beyond traditional community consultation and engage in true co-design. It provides a comprehensive process for creating services, programs, and technology solutions with diverse community members, not just for them.
@@ -26,7 +28,7 @@ This framework ensures every new library initiative is relevant, respectful, and
 
 ### [Phase 2: The Focus](docs/phases/02-the-focus.md)
 **What is the real challenge we need to solve?**
-- Synthesizing insights into Point of View statements
+- Synthesising insights into Point of View statements
 - Collaborative reframing into "How Might We..." questions
 - Dot-voting to select critical challenges
 
@@ -71,9 +73,9 @@ Community-Centred Design is purpose-built for public libraries because it:
 
 We welcome contributions to improve this framework! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
-## License
+## Licence
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT Licence. See the [LICENSE](LICENSE) file for details.
 
 ## Support
 

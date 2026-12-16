@@ -12,7 +12,7 @@ The Idea phase is about generating a wide variety of creative solutions to addre
 - Facilitate inclusive brainstorming sessions with diverse groups
 - Include both library staff and community members
 - Create a safe space where all ideas are welcome
-- Use energizing activities to get creative juices flowing
+- Use energising activities to get creative juices flowing
 
 ### 2. Creative Brainstorming Techniques
 
@@ -46,19 +46,19 @@ The Idea phase is about generating a wide variety of creative solutions to addre
 - Look for unexpected connections between ideas
 - Create thematic clusters that represent different approaches
 
-### 5. Idea Prioritization
+### 5. Idea Prioritisation
 - Use dot-voting to identify the most promising ideas
 - Consider both impact and feasibility
 - Look for ideas that are culturally relevant and innovative
 - Select 3-5 top ideas for further development
 
 ## Desired Outcome
-A wide variety of potential solutions, visually organized and prioritized based on their potential impact and feasibility.
+A wide variety of potential solutions, visually organised and prioritised based on their potential impact and feasibility.
 
 ## Tools and Templates
 - [Brainstorming Techniques Guide](/resources/tools/brainstorming-techniques.md)
 - [Idea Clustering Template](/resources/templates/idea-clustering-template.md)
-- [Prioritization Matrix](/resources/templates/prioritization-matrix.md)
+- [Prioritisation Matrix](/resources/templates/prioritization-matrix.md)
 
 ## Success Indicators
 - You have generated 50+ ideas in the session
@@ -83,10 +83,10 @@ A wide variety of potential solutions, visually organized and prioritized based 
 
 ## Example Ideas for Digital Literacy
 - Peer-to-peer learning circles in community languages
-- Mobile digital literacy van that visits community centers
+- Mobile digital literacy van that visits community centres
 - Gamified learning apps with cultural themes
 - Intergenerational learning programs
 - Community champions as digital literacy ambassadors
 
 ## Next Steps
-Once you have a collection of prioritized ideas, move to [Phase 4: The Story](04-the-story.md) to develop your top idea into a tangible prototype.
+Once you have a collection of prioritised ideas, move to [Phase 4: The Story](04-the-story.md) to develop your top idea into a tangible prototype.

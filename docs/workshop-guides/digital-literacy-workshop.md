@@ -17,7 +17,7 @@ This workshop applies the Community-Centred Design framework to the challenge of
 
 ## Materials Needed
 - Large sheets of paper or whiteboards
-- Sticky notes in multiple colors
+- Sticky notes in multiple colours
 - Markers and pens
 - Timer
 - Camera for documentation
@@ -139,7 +139,7 @@ This workshop applies the Community-Centred Design framework to the challenge of
 - **Brief Community Members**: Explain the process and their role
 
 ### During the Workshop
-- **Keep Energy High**: Use energizing activities and breaks
+- **Keep Energy High**: Use energising activities and breaks
 - **Encourage Participation**: Use structured techniques to ensure everyone contributes
 - **Document Everything**: Take photos and notes throughout
 - **Stay Flexible**: Adjust timing based on group dynamics
