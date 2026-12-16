@@ -19,8 +19,8 @@ HMW questions transform problems into opportunities by:
 - **Not Too Broad**: Avoid questions that are too vague to guide ideation
 - **Just Right**: Specific enough to provide direction, broad enough to allow creativity
 
-### 2. Human-Centered
-- **Focus on People**: Center the question on human needs and experiences
+### 2. Human-Centred
+- **Focus on People**: Centre the question on human needs and experiences
 - **Include Context**: Consider the specific community and situation
 - **Address Real Needs**: Based on actual insights from community research
 
@@ -69,7 +69,7 @@ HMW questions transform problems into opportunities by:
 ### 1. Start with Insights
 - **Review Research**: Look at personas, empathy maps, and community insights
 - **Identify Patterns**: Find common themes and challenges
-- **Focus on Needs**: Center on what community members actually need
+- **Focus on Needs**: Centre on what community members actually need
 - **Consider Context**: Think about the specific situation and environment
 - **Look for Opportunities**: Identify strengths and assets to build on
 
@@ -122,7 +122,7 @@ HMW questions transform problems into opportunities by:
 ### 1. Quality Checklist
 - [ ] **Clear and Specific**: Easy to understand and focused
 - [ ] **Actionable**: Inspires concrete solutions
-- [ ] **Human-Centered**: Focuses on people and their needs
+- [ ] **Human-Centred**: Focuses on people and their needs
 - [ ] **Culturally Relevant**: Appropriate for the target community
 - [ ] **Optimistic**: Maintains positive, solution-focused tone
 - [ ] **Broad Enough**: Allows for creative and diverse solutions

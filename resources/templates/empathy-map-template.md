@@ -4,7 +4,7 @@
 Use this empathy map to better understand your community members' perspectives, needs, and experiences. This tool helps you step into their shoes and see the world from their point of view.
 
 ## Instructions
-1. Place the person or user group you're focusing on in the center
+1. Place the person or user group you're focusing on in the centre
 2. Fill out each quadrant based on your observations, interviews, and research
 3. Use sticky notes or bullet points for easy editing
 4. Involve your team in the process for diverse perspectives
@@ -38,7 +38,7 @@ Use this empathy map to better understand your community members' perspectives, 
 - 
 
 ### **DOES**
-*What actions and behaviors does your user take? What do they do differently?*
+*What actions and behaviours does your user take? What do they do differently?*
 
 - 
 - 
@@ -71,7 +71,7 @@ Use this empathy map to better understand your community members' perspectives, 
 3. 
 
 ## Next Steps
-*How will you use these insights in your community-centered design process?*
+*How will you use these insights in your community-centred design process?*
 
 - 
 - 

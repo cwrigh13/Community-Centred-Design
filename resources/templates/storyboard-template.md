@@ -351,7 +351,7 @@ Map how the character's emotions change throughout the story:
 - 
 - 
 
-**Colors/mood:**
+**Colours/mood:**
 - 
 - 
 - 

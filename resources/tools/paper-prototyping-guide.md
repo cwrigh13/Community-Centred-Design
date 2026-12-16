@@ -16,15 +16,15 @@ Paper prototyping involves creating simple, hand-drawn mock-ups of interfaces, f
 
 ### Basic Supplies
 - Large sheets of paper (A3 or flip chart paper)
-- Colored markers and pens
-- Sticky notes in different sizes and colors
+- Coloured markers and pens
+- Sticky notes in different sizes and colours
 - Scissors and tape
 - Rulers or straight edges
 - Camera for documentation
 
 ### Optional Materials
 - Cardboard for 3D prototypes
-- Colored paper for backgrounds
+- Coloured paper for backgrounds
 - Transparent overlays for interactive elements
 - Post-it flags for navigation elements
 
@@ -45,7 +45,7 @@ Paper prototyping involves creating simple, hand-drawn mock-ups of interfaces, f
 
 ### 3. Visual Hierarchy
 - Use different sizes to show importance
-- Use colors to group related elements
+- Use colours to group related elements
 - Make text large and readable
 - Leave plenty of white space
 
@@ -78,7 +78,7 @@ Paper prototyping involves creating simple, hand-drawn mock-ups of interfaces, f
 
 ### 1. Preparation
 - Set up a comfortable testing environment
-- Have all prototype pieces ready and organized
+- Have all prototype pieces ready and organised
 - Prepare questions to ask participants
 - Set up recording equipment (with permission)
 
@@ -86,7 +86,7 @@ Paper prototyping involves creating simple, hand-drawn mock-ups of interfaces, f
 - **Introduction**: Explain what you're testing and why
 - **Warm-up**: Start with easy questions to build comfort
 - **Task-based Testing**: Give participants specific tasks to complete
-- **Think Aloud**: Ask participants to verbalize their thoughts
+- **Think Aloud**: Ask participants to verbalise their thoughts
 - **Observation**: Watch how they interact with the prototype
 
 ### 3. Key Questions to Ask
@@ -105,7 +105,7 @@ Paper prototyping involves creating simple, hand-drawn mock-ups of interfaces, f
 ## Facilitation Tips
 
 ### 1. Creating a Safe Environment
-- Emphasize that you're testing the design, not the person
+- Emphasise that you're testing the design, not the person
 - Encourage honest feedback
 - Thank participants for their input
 - Make it clear that all feedback is valuable
@@ -217,7 +217,7 @@ A successful paper prototyping session will result in:
 ## Next Steps
 
 After paper prototyping:
-1. **Analyze Results**: Review all feedback and observations
+1. **Analyse Results**: Review all feedback and observations
 2. **Refine Concepts**: Make changes based on testing insights
 3. **Create Higher-Fidelity Prototypes**: Develop more detailed versions
 4. **Plan Implementation**: Use insights to guide development

@@ -102,7 +102,7 @@ This checklist helps you plan and execute a successful pilot program for your Co
 - [ ] Observations documented
 - [ ] Success metrics measured
 
-### ✅ Analyze Results
+### ✅ Analyse Results
 - [ ] What assumptions were validated?
 - [ ] What assumptions were invalidated?
 - [ ] What unexpected insights emerged?
@@ -165,11 +165,11 @@ This checklist helps you plan and execute a successful pilot program for your Co
 - Participant satisfaction
 - Staff satisfaction
 - Community partner feedback
-- Observed behaviors
+- Observed behaviours
 - Stories and testimonials
 
 ### Impact Metrics
-- Changes in participant behavior
+- Changes in participant behaviour
 - Community relationship improvements
 - Staff learning and development
 - Service quality improvements
@@ -179,4 +179,4 @@ This checklist helps you plan and execute a successful pilot program for your Co
 
 **Remember**: A pilot is a learning opportunity. The goal is not perfection, but learning and improvement. Be open to what you discover and ready to adapt based on community feedback.
 
-**Community-Centred Design Principle**: Keep the community at the center of every decision. Their feedback, needs, and preferences should guide all pilot planning and implementation decisions.
+**Community-Centred Design Principle**: Keep the community at the centre of every decision. Their feedback, needs, and preferences should guide all pilot planning and implementation decisions.

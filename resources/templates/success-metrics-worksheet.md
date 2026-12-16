@@ -1,13 +1,13 @@
 # Success Metrics Worksheet
 
 ## Overview
-Use this worksheet to define clear, measurable indicators of success for your community-centered design project. Good metrics help you track progress, make data-driven decisions, and demonstrate impact.
+Use this worksheet to define clear, measurable indicators of success for your community-centred design project. Good metrics help you track progress, make data-driven decisions, and demonstrate impact.
 
 ## Instructions
 1. Start with your project goals and desired outcomes
 2. Identify both quantitative and qualitative measures
 3. Ensure metrics are specific, measurable, and meaningful
-4. Plan how you'll collect and analyze the data
+4. Plan how you'll collect and analyse the data
 5. Set realistic targets and timelines
 
 ---
@@ -56,7 +56,7 @@ Use this worksheet to define clear, measurable indicators of success for your co
 *What areas of change are you trying to create? Check all that apply:*
 
 - [ ] Individual knowledge/skills
-- [ ] Individual behavior change
+- [ ] Individual behaviour change
 - [ ] Community engagement/participation
 - [ ] Social connections/networks
 - [ ] Economic opportunities
@@ -410,7 +410,7 @@ Use this worksheet to define clear, measurable indicators of success for your co
 - 
 
 ### Next steps:
-- [ ] Finalize data collection tools
+- [ ] Finalise data collection tools
 - [ ] Train team on data collection
 - [ ] Establish data management systems
 - [ ] Begin baseline data collection

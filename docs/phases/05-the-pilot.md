@@ -78,7 +78,7 @@ A validated service concept and a clear, documented plan for a low-cost, low-ris
 - [ ] Issues logged and addressed
 
 ### Post-Pilot
-- [ ] Results analyzed
+- [ ] Results analysed
 - [ ] Lessons learned documented
 - [ ] Community feedback gathered
 - [ ] Next steps determined
@@ -86,9 +86,11 @@ A validated service concept and a clear, documented plan for a low-cost, low-ris
 
 ## Example Pilot Plan: Digital Literacy Program
 
+*Illustrative figures for planning purposes, not results from a real pilot.*
+
 **Pilot Duration**: 6 weeks
 **Participants**: 10 new migrants
-**Location**: Community center meeting room
+**Location**: Community centre meeting room
 **Resources**: 1 library staff member, 2 community champions
 **Success Metrics**: 80% completion rate, 90% satisfaction score
 **Cost**: $500 for materials and refreshments

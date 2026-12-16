@@ -12,11 +12,11 @@ This framework is designed to empower Australian public library staff to move be
 
 Community-Centred Design emerged from years of practical experience working directly with CALD communities across Sydney, Australia. While it draws inspiration from established methodologies like [Design Thinking](https://en.wikipedia.org/wiki/Design_thinking) and [Art Thinking](https://www.artthinking.com.au/), this framework was specifically developed through hands-on collaboration with diverse communities, recognising that generic design approaches often fall short in multicultural public service contexts.
 
-The framework's development was grounded in the understanding that CALD communities in Australia face unique challenges when accessing library services—from language barriers and unfamiliar service models to cultural differences in information-seeking behaviours. Rather than adapting existing frameworks, this approach was built from the ground up through direct community engagement, iterative testing, and continuous refinement based on real-world outcomes.
+The framework's development was grounded in the understanding that CALD communities in Australia face unique challenges when accessing library services, from language barriers and unfamiliar service models to cultural differences in information-seeking behaviours. Rather than adapting existing frameworks, this approach was built from the ground up through direct community engagement, iterative testing, and continuous refinement based on real-world outcomes.
 
-What sets Community-Centred Design apart is its foundation in lived experience rather than theoretical models. Every principle, phase, and activity has been tested and refined through actual projects with CALD communities, ensuring that the framework not only sounds good on paper but delivers meaningful results in practice. This Australian context is crucial—the framework incorporates specific cultural considerations, service delivery realities, and community dynamics that are unique to the Australian multicultural landscape.
+What sets Community-Centred Design apart is its foundation in lived experience rather than theoretical models. Every principle, phase, and activity has been tested and refined through actual projects with CALD communities, ensuring that the framework not only sounds good on paper but delivers meaningful results in practice. This Australian context is crucial, the framework incorporates specific cultural considerations, service delivery realities, and community dynamics that are unique to the Australian multicultural landscape.
 
-The emphasis on low-fidelity storytelling, for example, emerged directly from working with communities where English is not the first language, while the focus on cultural asset mapping grew from recognising the rich knowledge and networks that CALD communities bring to library partnerships. This is not design thinking adapted for libraries—this is a purpose-built framework for Australian public libraries serving diverse communities.
+The emphasis on low-fidelity storytelling, for example, emerged directly from working with communities where English is not the first language, while the focus on cultural asset mapping grew from recognising the rich knowledge and networks that CALD communities bring to library partnerships. This is not design thinking adapted for libraries, this is a purpose-built framework for Australian public libraries serving diverse communities.
 
 ## 3. The Core Principles
 
@@ -26,7 +26,7 @@ Community-Centred Design is guided by three foundational principles that merge c
 
 **Creative Ideation (Ideate + Divergence):** This principle encourages breaking free from traditional library service models. It uses creative, non-linear, and often visual brainstorming techniques to generate a wide range of solutions that are culturally relevant and innovative. It values diverse ideas and ensures that solutions are not limited by "the way things have always been done."
 
-**Low-Fidelity Storytelling (Prototype + Tangibility):** This principle focuses on making ideas tangible in a way that transcends language barriers. Instead of complex technical documents, we create simple, human-centred prototypes—like visual storyboards, role-playing scenarios, or paper mock-ups—to effectively communicate a proposed service to a multilingual audience, inviting feedback and co-creation.
+**Low-Fidelity Storytelling (Prototype + Tangibility):** This principle focuses on making ideas tangible in a way that transcends language barriers. Instead of complex technical documents, we create simple, human-centred prototypes, like visual storyboards, role-playing scenarios, or paper mock-ups, to effectively communicate a proposed service to a multilingual audience, inviting feedback and co-creation.
 
 ## 4. The Five Phases of the Framework
 
@@ -83,7 +83,7 @@ The framework unfolds over five distinct phases, moving from broad understanding
 
 **Key Activities:**
 - Sharing the storyboard or prototype with community members to gather feedback and validate core assumptions.
-- Developing a "Minimum Viable Pilot" plan—the smallest, simplest version of the service that can be tested live.
+- Developing a "Minimum Viable Pilot" plan, the smallest, simplest version of the service that can be tested live.
 - Defining clear success metrics for the pilot.
 - Creating a simple, actionable roadmap for implementation.
 

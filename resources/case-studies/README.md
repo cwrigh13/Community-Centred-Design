@@ -1,6 +1,6 @@
 # Case Studies
 
-This directory contains real-world examples of successful Community-Centred Design implementations in Australian public libraries.
+This folder is for documented examples of Community-Centred Design in Australian public libraries. None have been published here yet.
 
 ## Available Case Studies
 

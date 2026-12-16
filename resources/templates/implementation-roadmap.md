@@ -1,7 +1,7 @@
 # Implementation Roadmap Template
 
 ## Overview
-This template helps you plan and track the implementation of your community-centered design solution from concept to full deployment. Use it to break down complex projects into manageable phases.
+This template helps you plan and track the implementation of your community-centred design solution from concept to full deployment. Use it to break down complex projects into manageable phases.
 
 ## Instructions
 1. Define your overall goal and success metrics
@@ -49,7 +49,7 @@ This template helps you plan and track the implementation of your community-cent
 **Status:** [ ] Not Started [ ] In Progress [ ] Complete
 
 #### Key Activities
-- [ ] Finalize project scope and requirements
+- [ ] Finalise project scope and requirements
 - [ ] Secure necessary resources and funding
 - [ ] Assemble implementation team
 - [ ] Conduct detailed community needs assessment

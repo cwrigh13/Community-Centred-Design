@@ -4,18 +4,18 @@
 **What is the real challenge we need to solve?**
 
 ## Overview
-The Focus phase is about synthesizing all the rich insights gathered in The Conversation phase into a clear, actionable problem statement. This phase transforms qualitative research into a focused challenge that can guide the entire design process.
+The Focus phase is about synthesising all the rich insights gathered in The Conversation phase into a clear, actionable problem statement. This phase transforms qualitative research into a focused challenge that can guide the entire design process.
 
 ## Key Activities
 
-### 1. Synthesizing Insights
+### 1. Synthesising Insights
 - Review all personas, empathy maps, and key insights from Phase 1
 - Look for patterns and common themes across different community segments
 - Identify the most critical needs and barriers
 - Create a comprehensive picture of the community's challenges
 
 ### 2. Creating a Point of View (POV) Statement
-- Develop a clear, human-centered problem statement
+- Develop a clear, human-centred problem statement
 - Focus on the specific needs of your target community
 - Include both the functional and emotional aspects of the challenge
 - Ensure the POV is specific enough to guide ideation
@@ -50,7 +50,7 @@ A clear, concise, and human-centred problem statement that provides a unified fo
 
 ## Success Indicators
 - You have a single, clear POV statement
-- The POV is specific and human-centered
+- The POV is specific and human-centred
 - You have 3-5 well-crafted HMW questions
 - The selected HMW question has broad support from the team
 - The challenge is neither too broad nor too narrow

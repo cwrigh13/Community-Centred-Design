@@ -51,12 +51,12 @@ Effective community engagement is the foundation of Community-Centred Design. Th
 
 ## Community Spaces and Events
 
-### 1. Partner with Existing Organizations
-- **Community Centers**: Work with established community organizations
+### 1. Partner with Existing Organisations
+- **Community Centres**: Work with established community organisations
 - **Religious Institutions**: Partner with churches, mosques, temples
-- **Cultural Associations**: Connect with cultural and ethnic organizations
+- **Cultural Associations**: Connect with cultural and ethnic organisations
 - **Schools**: Engage with local schools and educational institutions
-- **Health Services**: Partner with community health organizations
+- **Health Services**: Partner with community health organisations
 
 ### 2. Create Welcoming Spaces
 - **Cultural Displays**: Showcase community art and cultural items
@@ -75,7 +75,7 @@ Effective community engagement is the foundation of Community-Centred Design. Th
 ## Working with Community Leaders
 
 ### 1. Identifying Leaders
-- **Formal Leaders**: Elected officials, religious leaders, organization heads
+- **Formal Leaders**: Elected officials, religious leaders, organisation heads
 - **Informal Leaders**: Respected community members, elders, influencers
 - **Cultural Brokers**: People who bridge different cultural communities
 - **Youth Leaders**: Young people who influence their peers
@@ -170,7 +170,7 @@ Effective community engagement is the foundation of Community-Centred Design. Th
 - **Don't Ignore Feedback**: Listen to and act on community input
 - **Don't Impose**: Don't force your ideas on communities
 - **Don't Give Up**: Persistence is key to successful engagement
-- **Don't Work in Isolation**: Collaborate with other organizations
+- **Don't Work in Isolation**: Collaborate with other organisations
 - **Don't Forget Follow-Up**: Always follow through on commitments
 - **Don't Ignore Cultural Differences**: Respect and value diversity
 
@@ -195,7 +195,7 @@ Effective community engagement is the foundation of Community-Centred Design. Th
 - Cultural diversity networks
 - Library community engagement groups
 - Intercultural communication specialists
-- Community development organizations
+- Community development organisations
 
 ## Conclusion
 

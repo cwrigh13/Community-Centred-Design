@@ -20,7 +20,7 @@ Use this template to systematically evaluate and prioritise ideas, features, or 
 **Decision deadline:** _______________  
 **Decision makers:** ________________
 
-### Items to Prioritize
+### Items to Prioritise
 List all ideas, features, solutions, or options you're evaluating:
 
 1. ________________________________

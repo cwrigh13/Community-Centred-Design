@@ -5,7 +5,7 @@ Cultural Asset Mapping is a powerful tool for understanding the strengths, resou
 
 ## What are Cultural Assets?
 
-Cultural assets are the people, places, organizations, traditions, and resources that contribute to a community's cultural identity and strength. They include:
+Cultural assets are the people, places, organisations, traditions, and resources that contribute to a community's cultural identity and strength. They include:
 
 ### People Assets
 - Community leaders and elders
@@ -18,7 +18,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - Business owners and entrepreneurs
 
 ### Place Assets
-- Cultural centers and community halls
+- Cultural centres and community halls
 - Religious institutions (churches, mosques, temples)
 - Parks and public spaces
 - Markets and shopping areas
@@ -27,12 +27,12 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - Sports facilities
 - Libraries and learning spaces
 
-### Organization Assets
+### Organisation Assets
 - Cultural associations and clubs
-- Religious organizations
+- Religious organisations
 - Community service groups
 - Professional associations
-- Youth organizations
+- Youth organisations
 - Women's groups
 - Senior citizen groups
 - Business associations
@@ -52,7 +52,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 ### 1. Preparation Phase
 
 #### Gather Information
-- Research existing community organizations
+- Research existing community organisations
 - Identify key community leaders and influencers
 - Review local directories and community resources
 - Check social media and online communities
@@ -60,7 +60,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 
 #### Prepare Materials
 - Large maps of the local area
-- Sticky notes in different colors
+- Sticky notes in different colours
 - Markers and pens
 - Camera for documentation
 - List of questions and prompts
@@ -68,7 +68,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 
 #### Recruit Participants
 - Community leaders and elders
-- Representatives from cultural organizations
+- Representatives from cultural organisations
 - Youth and young adults
 - Women's group representatives
 - Business owners and entrepreneurs
@@ -87,9 +87,9 @@ Cultural assets are the people, places, organizations, traditions, and resources
 #### Individual Mapping
 - Give each participant a map and sticky notes
 - Ask them to mark important cultural places
-- Have them identify key people and organizations
+- Have them identify key people and organisations
 - Encourage them to think about traditions and practices
-- Use different colors for different types of assets
+- Use different colours for different types of assets
 
 #### Group Discussion
 - Share individual maps with the group
@@ -107,8 +107,8 @@ Cultural assets are the people, places, organizations, traditions, and resources
 
 ### 3. Analysis and Application
 
-#### Categorize Assets
-- Group assets by type (people, places, organizations, traditions)
+#### Categorise Assets
+- Group assets by type (people, places, organisations, traditions)
 - Identify the most important or influential assets
 - Look for gaps or missing assets
 - Consider how assets complement each other
@@ -122,7 +122,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - How can cultural assets inform program design?
 
 #### Create Action Plan
-- Prioritize which assets to engage with first
+- Prioritise which assets to engage with first
 - Develop strategies for building relationships
 - Plan how to involve assets in service design
 - Identify resources needed for partnerships
@@ -135,7 +135,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - Who do people go to for advice and support?
 - Who are the cultural keepers and tradition bearers?
 - Who are the young people who influence others?
-- Who are the women who lead and organize?
+- Who are the women who lead and organise?
 - Who are the business owners and entrepreneurs?
 - Who are the educators and mentors?
 - Who are the cultural brokers and translators?
@@ -150,12 +150,12 @@ Cultural assets are the people, places, organizations, traditions, and resources
 - Where do people go for health and wellness?
 - Where are the public spaces and parks?
 
-### Organization Assets
+### Organisation Assets
 - What cultural associations exist in your community?
-- What religious organizations are active?
+- What religious organisations are active?
 - What community service groups operate here?
 - What professional associations are represented?
-- What youth organizations are active?
+- What youth organisations are active?
 - What women's groups exist?
 - What senior citizen groups are active?
 - What business associations operate here?
@@ -205,7 +205,7 @@ Cultural assets are the people, places, organizations, traditions, and resources
 ### Challenge: Limited Community Participation
 **Solutions:**
 - Go to where community members already gather
-- Partner with existing community organizations
+- Partner with existing community organisations
 - Offer incentives that are culturally appropriate
 - Make participation easy and convenient
 - Address practical barriers (transportation, childcare, timing)
@@ -248,7 +248,7 @@ A successful cultural asset mapping process will result in:
 ## Next Steps
 
 After completing cultural asset mapping:
-1. **Analyze Results**: Review findings and identify key opportunities
+1. **Analyse Results**: Review findings and identify key opportunities
 2. **Develop Relationships**: Begin building relationships with key assets
 3. **Create Partnerships**: Develop formal and informal partnerships
 4. **Design Services**: Use asset knowledge to inform service design
@@ -260,7 +260,7 @@ After completing cultural asset mapping:
 
 ### Mapping Tools
 - Large maps of the local area
-- Sticky notes in different colors
+- Sticky notes in different colours
 - Markers and pens
 - Camera for documentation
 - Flip chart paper

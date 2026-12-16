@@ -28,7 +28,7 @@ A Point of View statement defines the specific user and need that your design te
 - **Demographics:** 
 - **Location/context:** 
 - **Relevant experiences:** 
-- **Key behaviors:** 
+- **Key behaviours:** 
 - **Goals/motivations:** 
 
 ### Why this specific user?
@@ -87,7 +87,7 @@ Try writing your POV in different ways to find the most compelling framing:
 
 ### Is your POV good? Check these criteria:
 
-#### User-Centered
+#### User-Centred
 - [ ] Focuses on a real person/community (not an abstract demographic)
 - [ ] Based on actual research and empathy work
 - [ ] Specific enough to design for
@@ -186,7 +186,7 @@ _If you successfully address this POV, what would change for your user?_
 
 ### Community validation:
 - [ ] POV shared with community members
-- [ ] Community members recognize this need
+- [ ] Community members recognise this need
 - [ ] Community members feel this is important to address
 
 ---
