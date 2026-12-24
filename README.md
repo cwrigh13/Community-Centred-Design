@@ -73,6 +73,10 @@ Community-Centred Design is purpose-built for public libraries because it:
 
 We welcome contributions to improve this framework! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
+## Author
+
+Built by [Court Laszlo Wright](https://www.cwrigh13.com/community-centred-design).
+
 ## Licence
 
 This project is licensed under the MIT Licence. See the [LICENSE](LICENSE) file for details.
